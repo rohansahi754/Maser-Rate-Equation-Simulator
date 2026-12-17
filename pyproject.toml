@@ -1,0 +1,12 @@
+[project]
+name = "masersim"
+version = "1.0.0"
+description = "Rate-equation simulator for the pentacene:p-terphenyl room-temperature maser"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scipy>=1.11", "matplotlib>=3.7"]
+
+[tool.setuptools]
+packages = ["masersim"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
